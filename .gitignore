@@ -1,0 +1,11 @@
+*.py
+*.pyc
+*.pyd
+*.exe
+*.dll
+*.zip
+*.7z
+*.rar
+build/
+dist/
+__pycache__/
