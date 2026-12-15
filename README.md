@@ -10,6 +10,14 @@
 [![License - Freeware](https://img.shields.io/badge/License-Freeware-blue)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit)
 [![Language - Bilingual](https://img.shields.io/badge/Lang-🇬🇧%20EN%20%7C%20🇫🇷%20FR-purple)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit)
 
+<br>
+
+[![Download Latest Release](https://img.shields.io/badge/📥_DOWNLOAD_WINDOWS_.ZIP-TÉLÉCHARGER_(RELEASES_v1.1.0)-10b981?style=for-the-badge)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest)
+[![Official GitHub Repository](https://img.shields.io/badge/🐙_OFFICIAL_GITHUB_PAGE-OUVRIR_LA_PAGE_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit)
+
+- 👉 **🇬🇧 Direct Links**: **[Download Page (GitHub Releases)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest)** • **[Direct `.ZIP` Download](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest/download/PADA_FFmpeg_ToolKit.zip)** • **[Main GitHub Repository](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit)**
+- 👉 **🇫🇷 Liens Directs** : **[Page de Téléchargement (GitHub Releases)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest)** • **[Téléchargement Direct du `.ZIP`](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest/download/PADA_FFmpeg_ToolKit.zip)** • **[Page Principale GitHub](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit)**
+
 ---
 
 ## 🆕 What's New in v1.1.0 / Nouveautés de la v1.1.0
