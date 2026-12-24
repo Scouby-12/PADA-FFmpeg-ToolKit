@@ -3,7 +3,7 @@
 > **The Ultimate Local Cyber-Studio Multimedia Suite powered by FFmpeg & FastAPI**  
 > *La suite logicielle locale ultime de post-production et de traitement multimédia propulsée par FFmpeg & FastAPI.*
 
-[![Release - v1.1.0](https://img.shields.io/badge/Version-v1.1.0-10b981)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases)
+[![Release - v1.2.0](https://img.shields.io/badge/Version-v1.2.0-10b981)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases)
 [![OS - Windows 10/11](https://img.shields.io/badge/OS-Windows%2010%20%7C%2011%20(64--bit)-0078D6?logo=windows&logoColor=white)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases)
 [![Engine - FFmpeg 7.1](https://img.shields.io/badge/Engine-FFmpeg%207.1%20%2B%20FFprobe-007808?logo=ffmpeg&logoColor=white)](https://ffmpeg.org)
 [![UI - HUD Dark Studio](https://img.shields.io/badge/UI-Cyber--Dark%20HUD%20Studio-38bdf8)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit)
@@ -12,13 +12,36 @@
 
 <br>
 
-[![Download Latest Release](https://img.shields.io/badge/📥_DOWNLOAD_WINDOWS_.ZIP-TÉLÉCHARGER_(RELEASES_v1.1.0)-10b981?style=for-the-badge)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest)
+[![Download Latest Release](https://img.shields.io/badge/📥_DOWNLOAD_WINDOWS_.ZIP-TÉLÉCHARGER_(RELEASES_v1.2.0)-10b981?style=for-the-badge)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest)
 [![Official GitHub Repository](https://img.shields.io/badge/🐙_OFFICIAL_GITHUB_PAGE-OUVRIR_LA_PAGE_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit)
 
 - 👉 **🇬🇧 Direct Links**: **[Download Page (GitHub Releases)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest)** • **[Direct `.ZIP` Download](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest/download/PADA_FFmpeg_ToolKit.zip)** • **[Main GitHub Repository](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit)**
 - 👉 **🇫🇷 Liens Directs** : **[Page de Téléchargement (GitHub Releases)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest)** • **[Téléchargement Direct du `.ZIP`](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest/download/PADA_FFmpeg_ToolKit.zip)** • **[Page Principale GitHub](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit)**
 
 ---
+
+## 🆕 What's New in v1.2.0 / Nouveautés de la v1.2.0 (Christmas Edition 🎄)
+
+### 🇬🇧 English — Release Highlights (v1.2.0)
+- **🎓 Brand-New Dedicated Tab `Chapters & Tutorial` (OBS Studio Workflow)**: Create timed explanatory lower-third/header banners (`Start`, `End`, `Chapter Title` + multi-line explanation) with live video preview, 3 visual themes (*Cyber-Dark*, *Cinema Gold*, *High-Contrast Light*), soft fade-in/out, **simultaneous permanent Copyright burn-in in the same single pass**, **real interactive native MP4/MKV chapters** (navigable in VLC / players), one-click **YouTube Timestamps** copy, and JSON save/load!
+- **⏱️ Single & Multi-Zone Speed Ramping (`[IN ➜ OUT]`) + Dedicated Monitor**: Apply speed changes (`%`, multiplier, or target duration) to **one zone OR multiple independent zones in a single FFmpeg pass** (e.g. `25%` slow-mo, `400%` fast-forward, `50%` slow-mo — everything in between stays at `1x` normal speed!). Includes a dedicated interactive video monitor with draggable NLE handles, frame-by-frame stepping, zone loop playback, timeline highlights, and per-zone mute option.
+- **✨ Studio Video & Audio Transitions (`xfade` / `acrossfade`)**: Smooth synced transitions (*Crossfade*, *Dip to Black*, *White Flash*, *Slide*, *Wipe*, *Iris Circle Open* — `0.5s` to `2.0s`) when merging **Multi-Segments** or assembling clips in the **Multi-Video Sequencer**.
+- **🖼️+T Combined Watermark (`Logo PNG + Text` in 1 Pass)**: Overlay a transparent PNG logo **and** an independent text watermark simultaneously (e.g. store logo top-right + artist name bottom-left) with two independent draggable boxes and anchor grids in a single encoding pass.
+- **📱 Universal Smartphone & Drone Preview Engine (GPU NVENC)**: Automatic background preview proxy (with **HDR ➔ SDR BT.709 tonemapping** & zero flicker!) for **HEVC/H.265**, **10-bit HDR10+**, high-resolution portrait videos (`> 2160px`, e.g. Samsung S23+ / iPhone Pro), and legacy formats (`.flv`, `.avi`, `.wmv`). Your original file stays untouched for lossless `-c copy` cutting, and all H.264 exports enforce universal **8-bit `yuv420p` + `+faststart`**.
+- **🧭 Smarter Multi-Drive Drag & Drop + Scrollable Tab Bar**: Drag & Drop now resolves files across **all drives (`C:`–`Z:`), NAS, open Explorer windows, and USB MTP devices**, and the main tab bar scrolls horizontally with the mouse wheel (Firefox & Chromium).
+
+### 🇫🇷 Français — Points Clés de la Mise à Jour (v1.2.0)
+- **🎓 Nouvel Onglet dédié `Chapitres & Tutoriel` (Spécial OBS Studio)** : Créez une liste chronologique de bandeaux explicatifs horodatés (`Début`, `Fin`, `Titre de chapitre` + phrase multi-lignes) avec aperçu vidéo en direct, 3 thèmes (*Cyber-Dark*, *Cinéma Or*, *Clair*), fondus doux, **gravure simultanée du Copyright permanent en 1 seule passe**, **vrais chapitres natifs interactifs MP4/MKV** (navigables dans VLC / lecteurs), copie **Chapitrage YouTube** en 1 clic et sauvegarde/chargement JSON !
+- **⏱️ Speed Ramping 1 Zone & Multi-Zones (`[IN ➜ OUT]`) + Moniteur Dédié** : Accélérez ou ralentissez **une plage OU plusieurs plages indépendantes dans la même vidéo en 1 seule passe FFmpeg** (ex: `25%`, `400%`, `50%` — tout le reste demeure à vitesse normale `1x`). Inclut un moniteur interactif dédié avec poignées `[IN]`/`[OUT]`, navigation image par image, boucle sur la zone, surbrillance timeline et option silence sur les zones modifiées.
+- **✨ Transitions Studio Vidéo & Audio (`xfade` / `acrossfade`)** : Transitions fluides synchronisées (*Fondu enchaîné*, *Fondu au noir*, *Flash blanc*, *Glissement*, *Volet*, *Ouverture circulaire Iris* — de `0.5 s` à `2.0 s`) lors de la fusion **Multi-Segments** et dans le **Séquenceur Multi-Vidéos**.
+- **🖼️+T Filigrane Combiné (`Logo PNG + Texte` en 1 Passe)** : Superposez simultanément un logo PNG transparent **et** un texte indépendant (ex: logo en haut à droite + nom en bas à gauche) avec 2 cadres déplaçables librement à la souris et 2 grilles d'ancrage, encodés en une seule passe.
+- **📱 Moteur d'Aperçu Universel Smartphones & Drones (Accéléré GPU NVENC)** : Génération automatique d'un proxy d'aperçu fluide (avec **tonemapping HDR ➔ SDR BT.709** sans scintillement !) pour les vidéos **HEVC/H.265**, **10-bit HDR10+**, portrait haute résolution (`> 2160 px`, ex: Samsung S23+ / iPhone Pro) et anciens formats (`.flv`, `.avi`, `.wmv`). Votre fichier original reste intact pour la découpe directe `-c copy` sans perte, et tous les exports H.264 forcent le standard universel **8-bit `yuv420p` + `+faststart`**.
+- **🧭 Glisser-Déposer Multi-Disques Amélioré & Barre d'Onglets à la Molette** : Le Drag & Drop retrouve automatiquement vos fichiers sur **tous les disques (`C:`–`Z:`), NAS, fenêtres Explorer ouvertes et USB**, et la barre d'onglets défile à l'horizontale avec la molette de la souris (Firefox & Chromium).
+
+---
+
+<details>
+<summary><b>📋 Previous Release / Version précédente : v1.1.0</b></summary>
 
 ## 🆕 What's New in v1.1.0 / Nouveautés de la v1.1.0
 
@@ -39,6 +62,8 @@
 - **🎞️ Créateur de GIF & WebP Animé Haute Qualité** : Moteur à palette dédiée 256 couleurs (Lanczos + Sierra2) et WebP animé avec prévisualisation intégrée.
 - **🔄 Rotation Géométrique & Miroir** : Rotations `90° Horaire`, `90° Anti-horaire`, `180°`, Miroirs Horizontal et Vertical avec réinitialisation du tag smartphone et copie audio sans perte.
 - **💬 Import & Incrustation de Sous-titres Externes (`.srt`, `.ass`, `.ssa`, `.vtt`)** : Ajout de piste douce activable en 2 secondes (`-c copy`) avec langue/titre/défaut, ou gravure définitive dans l'image (*Hardsub*).
+
+</details>
 
 ---
 
@@ -179,4 +204,8 @@ Logiciel distribué gratuitement (**Freeware**) pour un usage personnel et profe
 | **09j. Toolbox — Geometric Rotation & Mirror Flip**<br>*Boîte à Outils — Rotation Géométrique & Effet Miroir* | ![Toolbox Rotate Flip](screenshots/Capture_09j_Advanced_Toolbox.PNG) |
 | **09k. Toolbox — External Subtitles (`.srt` / `.ass`)**<br>*Boîte à Outils — Sous-titres Externes (`.srt` / `.ass`)* | ![Toolbox Subtitles](screenshots/Capture_09k_Advanced_Toolbox.PNG) |
 | **10. Global Batch Processing Queue**<br>*File d'Attente Globale de Traitement par Lot* | ![Batch Queue](screenshots/Capture_10_Queue.PNG) |
+| **20. Studio Video & Audio Transitions (`v1.2.0`)**<br>*Transitions Studio Vidéo & Audio (`xfade` / `acrossfade`)* | ![Studio Transitions](screenshots/Capture_20_Transition.PNG) |
+| **21. Chapters & OBS Tutorial Studio (`v1.2.0`)**<br>*Studio Bandeaux de Chapitres & Tutoriel OBS (+ Copyright & MP4/MKV Chapters)* | ![Chapters & Tutorial Studio](screenshots/Capture_21_Chapter.PNG) |
+| **22. Single-Zone Speed Ramping Monitor (`v1.2.0`)**<br>*Vitesse Localisée `[IN ➜ OUT]` avec Moniteur Interactif* | ![Single-Zone Speed Ramping](screenshots/Capture_22_Part_For_Speed.PNG) |
+| **23. Multi-Zone Speed Ramping in 1 Pass (`v1.2.0`)**<br>*Speed Ramping Multi-Zones Indépendantes en 1 Passe* | ![Multi-Zone Speed Ramping](screenshots/Capture_23_Multi_Part_For_Speed.PNG) |
 
