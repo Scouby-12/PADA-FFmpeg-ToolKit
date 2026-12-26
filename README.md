@@ -3,7 +3,7 @@
 > **The Ultimate Local Cyber-Studio Multimedia Suite powered by FFmpeg & FastAPI**  
 > *La suite logicielle locale ultime de post-production et de traitement multimédia propulsée par FFmpeg & FastAPI.*
 
-[![Release - v1.2.0](https://img.shields.io/badge/Version-v1.2.0-10b981)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases)
+[![Release - v1.3.0](https://img.shields.io/badge/Version-v1.3.0-10b981)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases)
 [![OS - Windows 10/11](https://img.shields.io/badge/OS-Windows%2010%20%7C%2011%20(64--bit)-0078D6?logo=windows&logoColor=white)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases)
 [![Engine - FFmpeg 7.1](https://img.shields.io/badge/Engine-FFmpeg%207.1%20%2B%20FFprobe-007808?logo=ffmpeg&logoColor=white)](https://ffmpeg.org)
 [![UI - HUD Dark Studio](https://img.shields.io/badge/UI-Cyber--Dark%20HUD%20Studio-38bdf8)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit)
@@ -12,13 +12,36 @@
 
 <br>
 
-[![Download Latest Release](https://img.shields.io/badge/📥_DOWNLOAD_WINDOWS_.ZIP-TÉLÉCHARGER_(RELEASES_v1.2.0)-10b981?style=for-the-badge)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest)
+[![Download Latest Release](https://img.shields.io/badge/📥_DOWNLOAD_WINDOWS_.ZIP-TÉLÉCHARGER_(RELEASES_v1.3.0)-10b981?style=for-the-badge)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest)
 [![Official GitHub Repository](https://img.shields.io/badge/🐙_OFFICIAL_GITHUB_PAGE-OUVRIR_LA_PAGE_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit)
 
 - 👉 **🇬🇧 Direct Links**: **[Download Page (GitHub Releases)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest)** • **[Direct `.ZIP` Download](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest/download/PADA_FFmpeg_ToolKit.zip)** • **[Main GitHub Repository](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit)**
 - 👉 **🇫🇷 Liens Directs** : **[Page de Téléchargement (GitHub Releases)](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest)** • **[Téléchargement Direct du `.ZIP`](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit/releases/latest/download/PADA_FFmpeg_ToolKit.zip)** • **[Page Principale GitHub](https://github.com/Scouby-12/PADA-FFmpeg-ToolKit)**
 
 ---
+
+## 🆕 What's New in v1.3.0 / Nouveautés de la v1.3.0
+
+### 🇬🇧 English — Release Highlights (v1.3.0)
+- **📸 Precision Extraction Monitor (`Extract Images & Audio`)**: Brand-new full-width video player with millisecond HUD (`HH:MM:SS.mmm`), frame counter (`Frame #X • FPS`), scrubbable timeline, frame-by-frame transport (`Start`, `-5s`, `-1s`, `-1 Frame`, `Play`, `+1 Frame`, `+1s`, `+5s`, `End`), quick capture shortcut (`C`), and bidirectional **`Go`** buttons to preview any timecode or frame number before extracting with FFmpeg.
+- **🎞️ Reusable Surgical Monitors in *Advanced Toolbox***: Dedicated frame-accurate players now integrated into **Animated GIF / WebP** (Start/End handles + loop preview), **Test Sample Generator** (synced `%` / duration handles + loop preview), and **Rotation & Mirror** (live CSS orientation preview before encoding).
+- **↕️ Resizable Video Viewports (Aspect Ratio Preserved)**: Drag the discreet handle under any studio video monitor to enlarge or shrink the player height smoothly — **zero distortion** (`object-fit: contain`), double-click to reset, and height automatically remembered.
+- **📁 Smart Export Destination Selector (Left Panel)**: Three always-visible radio options — **Alongside source file (`PADA_FFmpeg_Output`)** *(default)*, **Project `output/` folder**, or **Custom folder** (native Windows folder picker) — with live resolved destination preview, automatic fallback to `output/` if read-only or temporary, and folder creation **only when a real export runs** (no empty folders).
+- **✅ Universal "Last Export" Quick Action Bar**: Appears automatically after any completed export with one-click **Open folder** (Windows Explorer) and **Load into workspace** (instant workflow chaining).
+- **🎵 Audio Album-Art Preview Fix**: Audio files (`.mp3`, `.flac`, `.m4a`, `.ogg`, etc.) with embedded cover art no longer trigger unnecessary video proxy generation.
+
+### 🇫🇷 Français — Points Clés de la Mise à Jour (v1.3.0)
+- **📸 Moniteur d'Extraction Chirurgical (`Extraction Images & Son`)** : Nouveau grand lecteur vidéo pleine largeur avec HUD milliseconde (`HH:MM:SS.mmm`), compteur de frames (`Frame #X • FPS`), timeline glissable, transport complet (`Début`, `-5s`, `-1s`, `-1 Frame`, `Lecture`, `+1 Frame`, `+1s`, `+5s`, `Fin`), raccourci de capture rapide (`C`) et boutons **`Aller`** pour vérifier visuellement un timecode ou un numéro de frame avant l'extraction FFmpeg.
+- **🎞️ Moniteurs Chirurgicaux dans la *Boîte à Outils Avancée*** : Lecteurs précis désormais intégrés à **GIF / WebP Animé** (poignées Début/Fin + lecture en boucle), **Échantillon Test (Sample)** (synchronisation `%` / durée + boucle) et **Rotation & Miroir** (aperçu visuel en direct avant encodage).
+- **↕️ Lecteurs Vidéo Redimensionnables (Proportions Préservées)** : Glissez la fine poignée sous chaque grand lecteur vidéo pour l'agrandir ou le réduire en direct (confort idéal sur écran 2K/4K), **sans aucune déformation** (`object-fit: contain`), double-clic pour réinitialiser et hauteur mémorisée automatiquement.
+- **📁 Sélecteur de Destination des Exports (Volet Gauche)** : 3 choix radio toujours visibles — **À côté du fichier (`PADA_FFmpeg_Output`)** *(par défaut)*, **Dossier `output/` du projet**, ou **Dossier personnalisé** (explorateur Windows natif) — avec aperçu en direct du vrai chemin, repli automatique sur `output/` si lecture seule ou temporaire, et création du dossier **uniquement lors d'un vrai traitement** (aucun dossier vide créé pour rien).
+- **✅ Barre Universelle « Dernier export »** : Apparaît automatiquement à la fin de chaque export avec **Ouvrir le dossier** (Explorateur Windows) et **Charger dans l'atelier** (chaînage en 1 clic d'une autre action).
+- **🎵 Correctif Aperçu Audio avec Pochette** : Les fichiers audio (`.mp3`, `.flac`, `.m4a`, `.ogg`, etc.) contenant une pochette d'album ne déclenchent plus de tentative inutile de proxy vidéo.
+
+---
+
+<details>
+<summary><b>📋 Previous Release / Version précédente : v1.2.0</b></summary>
 
 ## 🆕 What's New in v1.2.0 / Nouveautés de la v1.2.0 (Christmas Edition 🎄)
 
@@ -37,6 +60,8 @@
 - **🖼️+T Filigrane Combiné (`Logo PNG + Texte` en 1 Passe)** : Superposez simultanément un logo PNG transparent **et** un texte indépendant (ex: logo en haut à droite + nom en bas à gauche) avec 2 cadres déplaçables librement à la souris et 2 grilles d'ancrage, encodés en une seule passe.
 - **📱 Moteur d'Aperçu Universel Smartphones & Drones (Accéléré GPU NVENC)** : Génération automatique d'un proxy d'aperçu fluide (avec **tonemapping HDR ➔ SDR BT.709** sans scintillement !) pour les vidéos **HEVC/H.265**, **10-bit HDR10+**, portrait haute résolution (`> 2160 px`, ex: Samsung S23+ / iPhone Pro) et anciens formats (`.flv`, `.avi`, `.wmv`). Votre fichier original reste intact pour la découpe directe `-c copy` sans perte, et tous les exports H.264 forcent le standard universel **8-bit `yuv420p` + `+faststart`**.
 - **🧭 Glisser-Déposer Multi-Disques Amélioré & Barre d'Onglets à la Molette** : Le Drag & Drop retrouve automatiquement vos fichiers sur **tous les disques (`C:`–`Z:`), NAS, fenêtres Explorer ouvertes et USB**, et la barre d'onglets défile à l'horizontale avec la molette de la souris (Firefox & Chromium).
+
+</details>
 
 ---
 
@@ -208,4 +233,10 @@ Logiciel distribué gratuitement (**Freeware**) pour un usage personnel et profe
 | **21. Chapters & OBS Tutorial Studio (`v1.2.0`)**<br>*Studio Bandeaux de Chapitres & Tutoriel OBS (+ Copyright & MP4/MKV Chapters)* | ![Chapters & Tutorial Studio](screenshots/Capture_21_Chapter.PNG) |
 | **22. Single-Zone Speed Ramping Monitor (`v1.2.0`)**<br>*Vitesse Localisée `[IN ➜ OUT]` avec Moniteur Interactif* | ![Single-Zone Speed Ramping](screenshots/Capture_22_Part_For_Speed.PNG) |
 | **23. Multi-Zone Speed Ramping in 1 Pass (`v1.2.0`)**<br>*Speed Ramping Multi-Zones Indépendantes en 1 Passe* | ![Multi-Zone Speed Ramping](screenshots/Capture_23_Multi_Part_For_Speed.PNG) |
+| **30. Precision Extraction Monitor (`v1.3.0`)**<br>*Moniteur d'Extraction Chirurgical (`Extraction Images & Son`)* | ![Precision Extraction Monitor](screenshots/Capture_30_Extraction_Image_Avec_Lecteur.PNG) |
+| **31. Rotation & Mirror Live Preview Monitor (`v1.3.0`)**<br>*Moniteur d'Aperçu Rotation & Miroir en Direct* | ![Rotation and Mirror Live Preview](screenshots/Capture_31_Rotate_Flip_Avec_Lecteur.PNG) |
+| **32. Test Sample Generator Monitor (`v1.3.0`)**<br>*Moniteur du Générateur d'Échantillon Test (Sample)* | ![Test Sample Monitor](screenshots/Capture_32_Test_Sample_Avec_Lecteur.PNG) |
+| **33a. Resizable Video Player — Compact (`v1.3.0`)**<br>*Lecteur Vidéo Redimensionnable — Taille Standard* | ![Resizable Player Compact](screenshots/Capture_33_Redimension_Lecteur_1.PNG) |
+| **33b. Resizable Video Player — Expanded (`v1.3.0`)**<br>*Lecteur Vidéo Redimensionnable — Taille Agrandie (Proportions Préservées)* | ![Resizable Player Expanded](screenshots/Capture_33_Redimension_Lecteur_2.PNG) |
+| **34. Export Destination Selector (`v1.3.0`)**<br>*Sélecteur de Destination des Exports (`PADA_FFmpeg_Output` / `output/` / Personnalisé)* | ![Export Destination Selector](screenshots/Capture_34_Destination.PNG) |
 
