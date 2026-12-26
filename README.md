@@ -207,36 +207,36 @@ Logiciel distribué gratuitement (**Freeware**) pour un usage personnel et profe
 
 | Module (`🇬🇧 EN` / `🇫🇷 FR`) | Screenshot / Capture d'écran |
 | :--- | :--- |
-| **00. Startup Console**<br>*Console de Démarrage* | ![Startup Console](screenshots/Capture_00_Console_CMD.PNG) |
-| **01. Inspector & Track Manager**<br>*Inspecteur & Gestionnaire de Pistes* | ![Inspector & Tracks](screenshots/Capture_01_Inspector_Tracks.PNG) |
-| **02. Surgical Editing & Millisecond Cutting**<br>*Grand Moniteur de Montage & Découpe au Millième* | ![Editing & Cutting](screenshots/Capture_02_Editing_Cutting.PNG) |
-| **03. Split into Parts & Express Reassembly**<br>*Scission en Parties & Réassemblage Express* | ![Split into Parts](screenshots/Capture_03_Split_Into_Parts.PNG) |
-| **04a. Format Converter (Instant Copy Mode)**<br>*Convertisseur de Format (Mode Copie Instantané)* | ![Format Converter Copy](screenshots/Capture_04a_Format_Converter.PNG) |
-| **04b. Format Converter (Re-encoding, Scale & FPS)**<br>*Convertisseur de Format (Réencodage, Résolution & FPS)* | ![Format Converter Reencode](screenshots/Capture_04b_Format_Converter.PNG) |
-| **05. Surgical Frame, Audio & Video Extraction**<br>*Extraction Chirurgicale Images, Audio & Vidéo* | ![Extraction](screenshots/Capture_05_Extract.PNG) |
-| **06. Interactive Visual Cropping & Auto-Crop**<br>*Recadrage Visuel Interactif & Détection Bandes Noires* | ![Visual Cropping](screenshots/Capture_06_Crop.PNG) |
-| **07. Watermark, Transparent PNG Logo & Blur**<br>*Filigrane, Logo PNG Transparent & Censure* | ![Watermark & Overlay](screenshots/Capture_07_Watermark.PNG) |
-| **08. Multi-Page Contact Sheet Generator**<br>*Générateur de Planches Contact Multi-Pages* | ![Contact Sheet](screenshots/Capture_08_Contact_Sheet.PNG) |
-| **09a. Toolbox — Stream Integrity Scanner**<br>*Boîte à Outils — Vérificateur d'Intégrité de Flux* | ![Toolbox Integrity](screenshots/Capture_09a_Advanced_Toolbox.PNG) |
-| **09b. Toolbox — Test Sample Generator**<br>*Boîte à Outils — Générateur d'Échantillon Test* | ![Toolbox Sample](screenshots/Capture_09b_Advanced_Toolbox.PNG) |
-| **09c. Toolbox — HDR ➔ SDR (BT.709) Tonemapping**<br>*Boîte à Outils — Conversion HDR ➔ SDR (BT.709)* | ![Toolbox HDR to SDR](screenshots/Capture_09c_Advanced_Toolbox.PNG) |
-| **09d. Toolbox — 2-Pass Video Stabilization**<br>*Boîte à Outils — Stabilisation Vidéo Double Passe* | ![Toolbox Stabilization](screenshots/Capture_09d_Advanced_Toolbox.PNG) |
-| **09e. Toolbox — Spectral FFT Audio & Video Denoising**<br>*Boîte à Outils — Débruitage Spectral FFT Audio & Vidéo* | ![Toolbox Denoising](screenshots/Capture_09e_Advanced_Toolbox.PNG) |
-| **09f. Toolbox — Smart 5.1 ➔ 2.0 Stereo Downmix**<br>*Boîte à Outils — Downmix Intelligent 5.1 ➔ Stéréo 2.0* | ![Toolbox Downmix](screenshots/Capture_09f_Advanced_Toolbox.PNG) |
-| **09g. Toolbox — Speed, Slow-Mo & Target Duration**<br>*Boîte à Outils — Vitesse, Slow-Mo & Durée Cible* | ![Toolbox Speed](screenshots/Capture_09g_Advanced_Toolbox.PNG) |
-| **09h. Toolbox — Audio Volume & EBU R128 Loudnorm**<br>*Boîte à Outils — Volume Audio & Normalisation EBU R128* | ![Toolbox Volume](screenshots/Capture_09h_Advanced_Toolbox.PNG) |
-| **09i. Toolbox — Animated HD GIF & WebP Creator**<br>*Boîte à Outils — Créateur de GIF & WebP Animé HD* | ![Toolbox Animated GIF WebP](screenshots/Capture_09i_Advanced_Toolbox.PNG) |
-| **09j. Toolbox — Geometric Rotation & Mirror Flip**<br>*Boîte à Outils — Rotation Géométrique & Effet Miroir* | ![Toolbox Rotate Flip](screenshots/Capture_09j_Advanced_Toolbox.PNG) |
-| **09k. Toolbox — External Subtitles (`.srt` / `.ass`)**<br>*Boîte à Outils — Sous-titres Externes (`.srt` / `.ass`)* | ![Toolbox Subtitles](screenshots/Capture_09k_Advanced_Toolbox.PNG) |
-| **10. Global Batch Processing Queue**<br>*File d'Attente Globale de Traitement par Lot* | ![Batch Queue](screenshots/Capture_10_Queue.PNG) |
-| **20. Studio Video & Audio Transitions (`v1.2.0`)**<br>*Transitions Studio Vidéo & Audio (`xfade` / `acrossfade`)* | ![Studio Transitions](screenshots/Capture_20_Transition.PNG) |
-| **21. Chapters & OBS Tutorial Studio (`v1.2.0`)**<br>*Studio Bandeaux de Chapitres & Tutoriel OBS (+ Copyright & MP4/MKV Chapters)* | ![Chapters & Tutorial Studio](screenshots/Capture_21_Chapter.PNG) |
-| **22. Single-Zone Speed Ramping Monitor (`v1.2.0`)**<br>*Vitesse Localisée `[IN ➜ OUT]` avec Moniteur Interactif* | ![Single-Zone Speed Ramping](screenshots/Capture_22_Part_For_Speed.PNG) |
-| **23. Multi-Zone Speed Ramping in 1 Pass (`v1.2.0`)**<br>*Speed Ramping Multi-Zones Indépendantes en 1 Passe* | ![Multi-Zone Speed Ramping](screenshots/Capture_23_Multi_Part_For_Speed.PNG) |
-| **30. Precision Extraction Monitor (`v1.3.0`)**<br>*Moniteur d'Extraction Chirurgical (`Extraction Images & Son`)* | ![Precision Extraction Monitor](screenshots/Capture_30_Extraction_Image_Avec_Lecteur.PNG) |
-| **31. Rotation & Mirror Live Preview Monitor (`v1.3.0`)**<br>*Moniteur d'Aperçu Rotation & Miroir en Direct* | ![Rotation and Mirror Live Preview](screenshots/Capture_31_Rotate_Flip_Avec_Lecteur.PNG) |
-| **32. Test Sample Generator Monitor (`v1.3.0`)**<br>*Moniteur du Générateur d'Échantillon Test (Sample)* | ![Test Sample Monitor](screenshots/Capture_32_Test_Sample_Avec_Lecteur.PNG) |
-| **33a. Resizable Video Player — Compact (`v1.3.0`)**<br>*Lecteur Vidéo Redimensionnable — Taille Standard* | ![Resizable Player Compact](screenshots/Capture_33_Redimension_Lecteur_1.PNG) |
-| **33b. Resizable Video Player — Expanded (`v1.3.0`)**<br>*Lecteur Vidéo Redimensionnable — Taille Agrandie (Proportions Préservées)* | ![Resizable Player Expanded](screenshots/Capture_33_Redimension_Lecteur_2.PNG) |
-| **34. Export Destination Selector (`v1.3.0`)**<br>*Sélecteur de Destination des Exports (`PADA_FFmpeg_Output` / `output/` / Personnalisé)* | ![Export Destination Selector](screenshots/Capture_34_Destination.PNG) |
+| **Startup Console**<br>*Console de Démarrage* | ![Startup Console](screenshots/Capture_00_Console_CMD.PNG) |
+| **Inspector & Track Manager**<br>*Inspecteur & Gestionnaire de Pistes* | ![Inspector & Tracks](screenshots/Capture_01_Inspector_Tracks.PNG) |
+| **Surgical Editing & Millisecond Cutting**<br>*Grand Moniteur de Montage & Découpe au Millième* | ![Editing & Cutting](screenshots/Capture_02_Editing_Cutting.PNG) |
+| **Split into Parts & Express Reassembly**<br>*Scission en Parties & Réassemblage Express* | ![Split into Parts](screenshots/Capture_03_Split_Into_Parts.PNG) |
+| **Format Converter (Instant Copy Mode)**<br>*Convertisseur de Format (Mode Copie Instantané)* | ![Format Converter Copy](screenshots/Capture_04a_Format_Converter.PNG) |
+| **Format Converter (Re-encoding, Scale & FPS)**<br>*Convertisseur de Format (Réencodage, Résolution & FPS)* | ![Format Converter Reencode](screenshots/Capture_04b_Format_Converter.PNG) |
+| **Surgical Frame, Audio & Video Extraction**<br>*Extraction Chirurgicale Images, Audio & Vidéo* | ![Extraction](screenshots/Capture_05_Extract.PNG) |
+| **Interactive Visual Cropping & Auto-Crop**<br>*Recadrage Visuel Interactif & Détection Bandes Noires* | ![Visual Cropping](screenshots/Capture_06_Crop.PNG) |
+| **Watermark, Transparent PNG Logo & Blur**<br>*Filigrane, Logo PNG Transparent & Censure* | ![Watermark & Overlay](screenshots/Capture_07_Watermark.PNG) |
+| **Multi-Page Contact Sheet Generator**<br>*Générateur de Planches Contact Multi-Pages* | ![Contact Sheet](screenshots/Capture_08_Contact_Sheet.PNG) |
+| **Toolbox — Stream Integrity Scanner**<br>*Boîte à Outils — Vérificateur d'Intégrité de Flux* | ![Toolbox Integrity](screenshots/Capture_09a_Advanced_Toolbox.PNG) |
+| **Toolbox — Test Sample Generator**<br>*Boîte à Outils — Générateur d'Échantillon Test* | ![Toolbox Sample](screenshots/Capture_09b_Advanced_Toolbox.PNG) |
+| **Toolbox — HDR ➔ SDR (BT.709) Tonemapping**<br>*Boîte à Outils — Conversion HDR ➔ SDR (BT.709)* | ![Toolbox HDR to SDR](screenshots/Capture_09c_Advanced_Toolbox.PNG) |
+| **Toolbox — 2-Pass Video Stabilization**<br>*Boîte à Outils — Stabilisation Vidéo Double Passe* | ![Toolbox Stabilization](screenshots/Capture_09d_Advanced_Toolbox.PNG) |
+| **Toolbox — Spectral FFT Audio & Video Denoising**<br>*Boîte à Outils — Débruitage Spectral FFT Audio & Vidéo* | ![Toolbox Denoising](screenshots/Capture_09e_Advanced_Toolbox.PNG) |
+| **Toolbox — Smart 5.1 ➔ 2.0 Stereo Downmix**<br>*Boîte à Outils — Downmix Intelligent 5.1 ➔ Stéréo 2.0* | ![Toolbox Downmix](screenshots/Capture_09f_Advanced_Toolbox.PNG) |
+| **Toolbox — Speed, Slow-Mo & Target Duration**<br>*Boîte à Outils — Vitesse, Slow-Mo & Durée Cible* | ![Toolbox Speed](screenshots/Capture_09g_Advanced_Toolbox.PNG) |
+| **Toolbox — Audio Volume & EBU R128 Loudnorm**<br>*Boîte à Outils — Volume Audio & Normalisation EBU R128* | ![Toolbox Volume](screenshots/Capture_09h_Advanced_Toolbox.PNG) |
+| **Toolbox — Animated HD GIF & WebP Creator**<br>*Boîte à Outils — Créateur de GIF & WebP Animé HD* | ![Toolbox Animated GIF WebP](screenshots/Capture_09i_Advanced_Toolbox.PNG) |
+| **Toolbox — Geometric Rotation & Mirror Flip**<br>*Boîte à Outils — Rotation Géométrique & Effet Miroir* | ![Toolbox Rotate Flip](screenshots/Capture_09j_Advanced_Toolbox.PNG) |
+| **Toolbox — External Subtitles (`.srt` / `.ass`)**<br>*Boîte à Outils — Sous-titres Externes (`.srt` / `.ass`)* | ![Toolbox Subtitles](screenshots/Capture_09k_Advanced_Toolbox.PNG) |
+| **Global Batch Processing Queue**<br>*File d'Attente Globale de Traitement par Lot* | ![Batch Queue](screenshots/Capture_10_Queue.PNG) |
+| **Studio Video & Audio Transitions (`v1.2.0`)**<br>*Transitions Studio Vidéo & Audio (`xfade` / `acrossfade`)* | ![Studio Transitions](screenshots/Capture_20_Transition.PNG) |
+| **Chapters & OBS Tutorial Studio (`v1.2.0`)**<br>*Studio Bandeaux de Chapitres & Tutoriel OBS (+ Copyright & MP4/MKV Chapters)* | ![Chapters & Tutorial Studio](screenshots/Capture_21_Chapter.PNG) |
+| **Single-Zone Speed Ramping Monitor (`v1.2.0`)**<br>*Vitesse Localisée `[IN ➜ OUT]` avec Moniteur Interactif* | ![Single-Zone Speed Ramping](screenshots/Capture_22_Part_For_Speed.PNG) |
+| **Multi-Zone Speed Ramping in 1 Pass (`v1.2.0`)**<br>*Speed Ramping Multi-Zones Indépendantes en 1 Passe* | ![Multi-Zone Speed Ramping](screenshots/Capture_23_Multi_Part_For_Speed.PNG) |
+| **Precision Extraction Monitor (`v1.3.0`)**<br>*Moniteur d'Extraction Chirurgical (`Extraction Images & Son`)* | ![Precision Extraction Monitor](screenshots/Capture_30_Extraction_Image_Avec_Lecteur.PNG) |
+| **Rotation & Mirror Live Preview Monitor (`v1.3.0`)**<br>*Moniteur d'Aperçu Rotation & Miroir en Direct* | ![Rotation and Mirror Live Preview](screenshots/Capture_31_Rotate_Flip_Avec_Lecteur.PNG) |
+| **Test Sample Generator Monitor (`v1.3.0`)**<br>*Moniteur du Générateur d'Échantillon Test (Sample)* | ![Test Sample Monitor](screenshots/Capture_32_Test_Sample_Avec_Lecteur.PNG) |
+| **Resizable Video Player — Compact (`v1.3.0`)**<br>*Lecteur Vidéo Redimensionnable — Taille Standard* | ![Resizable Player Compact](screenshots/Capture_33_Redimension_Lecteur_1.PNG) |
+| **Resizable Video Player — Expanded (`v1.3.0`)**<br>*Lecteur Vidéo Redimensionnable — Taille Agrandie (Proportions Préservées)* | ![Resizable Player Expanded](screenshots/Capture_33_Redimension_Lecteur_2.PNG) |
+| **Export Destination Selector (`v1.3.0`)**<br>*Sélecteur de Destination des Exports (`PADA_FFmpeg_Output` / `output/` / Personnalisé)* | ![Export Destination Selector](screenshots/Capture_34_Destination.PNG) |
 
